@@ -12,8 +12,8 @@ pass =
   besked   
   skema    
 
-item= 
-  //ved elev
+item=                                                   
+  //ved elev                
   short                             
   card                                            
   long                                    
