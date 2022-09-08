@@ -13,7 +13,7 @@ pass =
   skema    
 
 item=                                                   
-  //ved elev                
+  //ved GET og elev                
   short                             
   card                                            
   long                                    
