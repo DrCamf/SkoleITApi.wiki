@@ -13,5 +13,9 @@ pass =
   skema    
 
 item= 
+  //ved elev
+  short                             
+  card                                            
+  long                                    
 
 id=
