@@ -16,7 +16,7 @@ item=
   //ved GET og elev                
   short                             
   card                                            
-  long 
+  long                                                     
   grades                               
                                    
 
